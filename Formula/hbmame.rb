@@ -1,10 +1,10 @@
 class Hbmame < Formula
   desc "HomeBrew MAME: hacks, homebrew and prototypes for the MAME emulator"
   homepage "https://hbmame.1emulation.com/"
-  url "https://github.com/Robbbert/hbmame/archive/refs/tags/tag2896.tar.gz"
-  version "0.289.6"
+  url "https://github.com/Robbbert/hbmame/archive/refs/tags/tag2898.tar.gz"
+  version "0.289.8"
   # The "Bump HBMAME" workflow fills in the real checksum. Do not edit by hand.
-  sha256 "6fb8ebbbf30e09c2397a4443eb50e12f9611187d6da0929bf0c5ff337b99a0bf"
+  sha256 "8c29a459f3aaf4667a1df010110993b6dd58127f3ae9b8b0b54697fd4764b74f"
   license "GPL-2.0-or-later"
   head "https://github.com/Robbbert/hbmame.git", branch: "master"
 
