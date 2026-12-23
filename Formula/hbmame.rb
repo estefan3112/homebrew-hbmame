@@ -21,9 +21,9 @@ class Hbmame < Formula
   end
 
   bottle do
-    root_url "https://github.com/estefan3112/homebrew-hbmame/releases/download/hbmame-0.289.6"
-    sha256 cellar: :any, arm64_tahoe:   "aa8bf3196dddc4d965787c786507121e97bd40b239883d46ee50066481432b5f"
-    sha256 cellar: :any, arm64_sequoia: "c845345aee2e9bd55510c365b99fd4e270a74876ec8d029dc94aaa8c6a0f8ede"
+    root_url "https://github.com/estefan3112/homebrew-hbmame/releases/download/hbmame-0.289.8"
+    sha256 cellar: :any, arm64_tahoe:   "f5d61e8f7cafa4430d9a52c45cd139afedc07a87592b002a1c1ea0e9a87d2925"
+    sha256 cellar: :any, arm64_sequoia: "316a1b5fff9519c7e3633241405a6d0629faa4cfd37ee613191cdda4252d8852"
   end
 
   depends_on "pkgconf" => :build
